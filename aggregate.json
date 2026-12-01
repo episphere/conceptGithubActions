@@ -249,11 +249,7 @@
     ]
   },
   "105941645": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd4PrWater_v2r0",
-      "SrvLAW_SeaAdd4PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 4- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "106010694": {
     "Variable Label": "Last Blood Transfusion Yr",
@@ -657,11 +653,7 @@
     ]
   },
   "118738120": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd6PrWater_v2r0",
-      "SrvLAW_SeaAdd6PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 6- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "118789503": {
     "Variable Label": "Liposuction",
@@ -838,6 +830,12 @@
       "SrvLAW_HomeAddOth10_v2r0"
     ]
   },
+  "124825757": {
+    "Variable Label": "Drink tap water",
+    "Variable Name": [
+      "SrvLAW_TapWaterNum_v3r0"
+    ]
+  },
   "124830305": {
     "Variable Label": "Number of Connect communications",
     "Variable Name": [
@@ -932,6 +930,12 @@
     "Variable Label": "Apartment, suite, unit, building, etc.",
     "Variable Name": [
       "SrvLAW_Apt1_v1r0"
+    ]
+  },
+  "129284742": {
+    "Variable Label": "Insulin Conc",
+    "Variable Name": [
+      "SrvMRE_InsulinConc_v2r0"
     ]
   },
   "129677435": {
@@ -1211,11 +1215,7 @@
     ]
   },
   "138116092": {
-    "Variable Label": "Drink tap water, hot tea",
-    "Variable Name": [
-      "SrvLAW_TapWaterTea_v3r0",
-      "SrvLAW_TapWaterTea_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you use tap water from your home to make a cup of hot tea? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "138332277": {
     "Variable Name": "Three to five times per week"
@@ -1448,6 +1448,12 @@
       "SrvSAS_Sunbathe12Mo_v1r0"
     ]
   },
+  "146384116": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_1PrimaryWater2_v2r0"
+    ]
+  },
   "146477090": {
     "Variable Name": "Type 1"
   },
@@ -1545,11 +1551,7 @@
     ]
   },
   "149476435": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd3PrWater2_v2r0",
-      "SrvLAW_SeaAdd3PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 3- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]."
   },
   "149514187": {
     "Variable Label": "State/Province",
@@ -1690,11 +1692,7 @@
     ]
   },
   "154170916": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_10PrimaryWater1_v2r0",
-      "SrvLAW_10PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 10- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "154229258": {
     "Variable Label": "Time, [OTHER FROM CURSCHT1]",
@@ -1724,6 +1722,12 @@
     "Variable Label": "Genital Warts",
     "Variable Name": [
       "SrvBOH_Warts_v1r0"
+    ]
+  },
+  "155987172": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_8PrimaryWater1_v2r0"
     ]
   },
   "156095877": {
@@ -2046,11 +2050,7 @@
     ]
   },
   "170035952": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd2PrWater_v2r0",
-      "SrvLAW_SeaAdd2PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 2- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "170270174": {
     "Variable Name": "Bermuda"
@@ -2194,6 +2194,12 @@
     "Variable Label": "Privacy Concerns",
     "Variable Name": [
       "HdRef_Privacy_v1r0"
+    ]
+  },
+  "175758099": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd2PrWater2_v2r0"
     ]
   },
   "175995366": {
@@ -2648,11 +2654,7 @@
     ]
   },
   "190307069": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_9PrimaryWater1_v2r0",
-      "SrvLAW_9PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 9- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "190347832": {
     "Variable Name": "How old were you when a doctor or other health professional first told you that you have or had Crohn's Disease ?"
@@ -2854,11 +2856,7 @@
     "Variable Name": "Sibling 1 - How old was your [SIBLING INITIALS OR NICKNAME/YOUR SIBLING] when they were first told by a doctor or other health professional that they have or had testicular cancer?"
   },
   "195367894": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_4PrimaryWater1_v2r0",
-      "SrvLAW_4PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 4- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "195399696": {
     "Variable Name": "Operations"
@@ -3200,6 +3198,12 @@
       "SrvBOH_HairMale_v1r0"
     ]
   },
+  "206484262": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_8PrimaryWater2_v2r0"
+    ]
+  },
   "206625031": {
     "Variable Label": "Skin Cx Dx Age",
     "Variable Name": [
@@ -3505,15 +3509,17 @@
       "SrvLAW_CurWork0_v1r0"
     ]
   },
+  "211515619": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_9PrimaryWater2_v2r0"
+    ]
+  },
   "211590917": {
     "Variable Name": "Often"
   },
   "211740798": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_8PrimaryWater1_v2r0",
-      "SrvLAW_8PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 8- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "212249150": {
     "Variable Name": "$50,000-$74,999/year"
@@ -4032,6 +4038,12 @@
   "233284019": {
     "Variable Name": "VIII, 8th"
   },
+  "233510215": {
+    "Variable Label": "Why smoke marijuana",
+    "Variable Name": [
+      "SrvSAS_WhySmokeTobMJ_v2r0"
+    ]
+  },
   "233764880": {
     "Variable Name": "Child 1- How old was your [CHILD INITIALS OR NICKNAME/YOUR CHILD] when they were first told by a doctor or other health professional that they have or had esophageal cancer?"
   },
@@ -4463,11 +4475,7 @@
     ]
   },
   "250486386": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_2PrimaryWater2_v2r0",
-      "SrvLAW_2PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 2- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "251048648": {
     "Variable Name": "What type(s) of transportation did you use to get from [insert address from PREWORK1 - PREWORK3/this address] back home? Select all that apply."
@@ -4592,6 +4600,12 @@
       "SrvMRE_hCG_v1r0"
     ]
   },
+  "256150169": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd1PrWater2_v2r0"
+    ]
+  },
   "256196714": {
     "Variable Label": "One Breast Removed",
     "Variable Name": [
@@ -4684,6 +4698,12 @@
     "Variable Label": "D/T Sample Received RRL",
     "Variable Name": [
       "ActCoT_SampleRecRRLDt_v1r0"
+    ]
+  },
+  "259621815": {
+    "Variable Label": "Drink tap water, coffee",
+    "Variable Name": [
+      "SrvLAW_TapWaterCoffee_v3r0"
     ]
   },
   "259643910": {
@@ -4985,11 +5005,7 @@
     ]
   },
   "265469878": {
-    "Variable Label": "Why use THC concentrates via dabbing",
-    "Variable Name": [
-      "SrvSAS_WhyTHC_v2r0",
-      "SrvSAS_WhyTHC_v2r0"
-    ]
+    "Variable Name": "Why [do/did] you dab THC concentrates? - SOURCE"
   },
   "265550580": {
     "Variable Name": "Didn't drink during this time"
@@ -5059,11 +5075,7 @@
     ]
   },
   "268240612": {
-    "Variable Label": "Why use electronic marijuana delivery devices that can be vaped",
-    "Variable Name": [
-      "SrvSAS_WhyUseEMJDev_v2r0",
-      "SrvSAS_WhyUseEMJDev_v2r0"
-    ]
+    "Variable Name": "Why [do/did] you vape cannabis? - SOURCE"
   },
   "268372217": {
     "Variable Name": "In total, how many months or years have you used the other type of estrogen-only medication?"
@@ -5179,12 +5191,14 @@
   "274189667": {
     "Variable Name": "Address 5- What is the full street address of the place you lived before? Please only include addresses where you have lived for at least two years. - SOURCE"
   },
-  "274257975": {
+  "274203387": {
     "Variable Label": "Primary water source",
     "Variable Name": [
-      "SrvLAW_SeaAdd7PrWater2_v2r0",
-      "SrvLAW_SeaAdd7PrWater2_v2r0"
+      "SrvLAW_SeaAdd4PrWater_v2r0"
     ]
+  },
+  "274257975": {
+    "Variable Name": "Seasonal Address 7- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "274396191": {
     "Variable Label": "First spent time at this address, year",
@@ -5199,11 +5213,7 @@
     ]
   },
   "274780951": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd10PrWater_v2r0",
-      "SrvLAW_SeaAdd10PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 10- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "274940131": {
     "Variable Label": "Country",
@@ -5475,6 +5485,12 @@
   "284446097": {
     "Variable Name": "Greece"
   },
+  "284545617": {
+    "Variable Label": "Drink tap water, other beverages or soup",
+    "Variable Name": [
+      "SrvLAW_TapWaterSoup_v3r0"
+    ]
+  },
   "284547539": {
     "Variable Label": "Street number",
     "Variable Name": [
@@ -5506,11 +5522,7 @@
     ]
   },
   "285545471": {
-    "Variable Label": "Drink tap water",
-    "Variable Name": [
-      "SrvLAW_TapWaterNum_v3r0",
-      "SrvLAW_TapWaterNum_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you drink tap water from your home? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "285845479": {
     "Variable Name": "Congo"
@@ -5696,6 +5708,12 @@
       "SrvMRE_IbuprofenTime_v1r0"
     ]
   },
+  "292827049": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_4PrimaryWater1_v2r0"
+    ]
+  },
   "293416815": {
     "Variable Label": "Bowel Mvmt Freq",
     "Variable Name": [
@@ -5787,11 +5805,7 @@
     ]
   },
   "296694684": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd9PrWater2_v2r0",
-      "SrvLAW_SeaAdd9PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 9- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "297016093": {
     "Variable Label": "Depression t-score, PROMIS-29",
@@ -5996,11 +6010,7 @@
     ]
   },
   "304685106": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd9PrWater_v2r0",
-      "SrvLAW_SeaAdd9PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 9- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "304927036": {
     "Variable Label": "Nolvadex",
@@ -6164,6 +6174,12 @@
       "SrvSS_SSN_Given_v1r0"
     ]
   },
+  "311724055": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd8PrWater2_v2r0"
+    ]
+  },
   "311891586": {
     "Variable Name": "What type(s) of transportation did you use to get from your home to [insert address from PREWORK1 - PREWORK3/this address]? Select all that apply."
   },
@@ -6208,6 +6224,12 @@
       "BioCol_Dev_v1r0_OutContSTRT1",
       "BioCol_Dev_v1r0_OutContamUT1",
       "BioCol_Dev_v1r0_OutContMWT1"
+    ]
+  },
+  "313246521": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_4PrimaryWater2_v2r0"
     ]
   },
   "313287837": {
@@ -6398,11 +6420,7 @@
     ]
   },
   "321932473": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAd10PrWater2_v2r0",
-      "SrvLAW_SeaAd10PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 10- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "322059622": {
     "Variable Name": "HFH Pop-Up"
@@ -6414,11 +6432,7 @@
     ]
   },
   "322665488": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd5PrWater_v2r0",
-      "SrvLAW_SeaAdd5PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 5- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "323106499": {
     "Variable Label": "Arthritis",
@@ -6518,6 +6532,12 @@
     "Variable Label": "Anxiety t-score, PROMIS-29",
     "Variable Name": [
       "SrvQOL_3moTAnxiety_v1r0"
+    ]
+  },
+  "329423052": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_9PrimaryWater1_v2r0"
     ]
   },
   "329536041": {
@@ -6721,11 +6741,7 @@
     "Variable Name": "Alive"
   },
   "337574535": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_11PrimaryWater1_v2r0",
-      "SrvLAW_11PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 11- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "337810964": {
     "Variable Label": "Days around tobacco smoke of others, past year",
@@ -7043,6 +7059,12 @@
   "351928156": {
     "Variable Name": "Previous address 1"
   },
+  "352237976": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_3PrimaryWater2_v2r0"
+    ]
+  },
   "352316035": {
     "Variable Name": "Didn't vape cannabis during this time"
   },
@@ -7190,6 +7212,12 @@
   "359034200": {
     "Variable Name": "Saint Helena, Ascension And Tristan Da Cunha"
   },
+  "359066098": {
+    "Variable Label": "Why use electronic marijuana delivery devices that can be vaped",
+    "Variable Name": [
+      "SrvSAS_WhyUseEMJDev_v2r0"
+    ]
+  },
   "359106014": {
     "Variable Name": "Kazakhstan"
   },
@@ -7278,11 +7306,7 @@
     "Variable Name": "Feel free to share anything else you'd like to tell us about your experience with the first Connect survey. - SOURCE"
   },
   "364303962": {
-    "Variable Label": "Drink tap water, other beverages or soup",
-    "Variable Name": [
-      "SrvLAW_TapWaterSoup_v3r0",
-      "SrvLAW_TapWaterSoup_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you use tap water from your home to make any other beverages or soup? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "364857371": {
     "Variable Label": "Taxi Cur Work Post Pan",
@@ -7360,11 +7384,7 @@
     ]
   },
   "367803647": {
-    "Variable Label": "Ed Level",
-    "Variable Name": [
-      "SrvBOH_EducLevel_v2r0",
-      "SrvBOH_EducLevel_v2r0"
-    ]
+    "Variable Name": "What is the highest level of school that you have completed? - SOURCE"
   },
   "367884741": {
     "Variable Name": "How old were you when you had your tonsils removed (tonsillectomy)?"
@@ -7560,11 +7580,7 @@
     ]
   },
   "377064836": {
-    "Variable Label": "Why smoke marijuana",
-    "Variable Name": [
-      "SrvSAS_WhySmokeMJ_v2r0",
-      "SrvSAS_WhySmokeMJ_v2r0"
-    ]
+    "Variable Name": "Why [do/did] you smoke cannabis? - SOURCE"
   },
   "377633816": {
     "Variable Label": "Not Interested In Rsch",
@@ -7714,6 +7730,12 @@
       "SrvCDx_UterineDxDt_v1r0"
     ]
   },
+  "383001913": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_6PrimaryWater1_v2r0"
+    ]
+  },
   "383015037": {
     "Variable Label": "Home Repair",
     "Variable Name": [
@@ -7734,6 +7756,12 @@
   },
   "384191091": {
     "Variable Name": "Which of these describes you best? Select all that apply. Note, you may select more than one group."
+  },
+  "384247618": {
+    "Variable Label": "No Mens Pd in 12 Mo - Why",
+    "Variable Name": [
+      "SrvMRE_NoPeriodReason_v2r2"
+    ]
   },
   "384403974": {
     "Variable Label": "City",
@@ -7790,11 +7818,7 @@
     ]
   },
   "386487941": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_7PrimaryWater1_v2r0",
-      "SrvLAW_7PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 7- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "386488297": {
     "Variable Label": "D/T Base Mod SAS Start",
@@ -8013,11 +8037,7 @@
     ]
   },
   "393682471": {
-    "Variable Label": "Drink tap water, iced tea",
-    "Variable Name": [
-      "SrvLAW_TapWaterIcedTea_v3r0",
-      "SrvLAW_TapWaterIcedTea_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you use tap water from your home to make a glass of iced tea? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "393920480": {
     "Variable Label": "Don't want to be seen as a fuss",
@@ -8053,6 +8073,12 @@
     "Variable Label": "Natural skin color",
     "Variable Name": [
       "SrvSAS_SkinColor_v1r0"
+    ]
+  },
+  "394783260": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd1PrWater_v2r0"
     ]
   },
   "394839071": {
@@ -8092,6 +8118,12 @@
     "Variable Label": "Oth Sitting Outside Work",
     "Variable Name": [
       "SrvMRE_SittingOut_v1r0"
+    ]
+  },
+  "396924473": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_1PrimaryWater1_v2r0"
     ]
   },
   "397748152": {
@@ -8432,6 +8464,12 @@
   "409324592": {
     "Variable Name": "In which season(s) you do high-intensity circuit training (such as P90x or Crossfit)? Select all that apply."
   },
+  "409356583": {
+    "Variable Label": "Why consume marijuana in food or drinks",
+    "Variable Name": [
+      "SrvSAS_WhyEdibles_v3r0"
+    ]
+  },
   "409608997": {
     "Variable Name": "Sudan"
   },
@@ -8487,6 +8525,12 @@
     "Variable Label": "When daily user, number of marijana with tobacco per day",
     "Variable Name": [
       "SrvSAS_NumTobMJPerDay_v2r1"
+    ]
+  },
+  "411992398": {
+    "Variable Label": "Ed Level",
+    "Variable Name": [
+      "SrvBOH_EducLevel_v2r0"
     ]
   },
   "412000022": {
@@ -8622,6 +8666,12 @@
       "SrvBOH_Child1Living_v1r0"
     ]
   },
+  "418408426": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_Chld1PrimWater_v2r0"
+    ]
+  },
   "418464677": {
     "Variable Label": "German",
     "Variable Name": [
@@ -8703,6 +8753,12 @@
   },
   "421221670": {
     "Variable Name": "Do you currently use any of these mouthwash products? Select all that apply."
+  },
+  "421525963": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd8PrWater_v2r0"
+    ]
   },
   "421586693": {
     "Variable Name": "What type(s) of transportation do you use to get to [insert address from CURWORKPOSTPAN1 - CURWORKPOSTPAN3/this address] from home? Select all that apply."
@@ -8852,11 +8908,7 @@
     ]
   },
   "426743354": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd1PrWater_v2r0",
-      "SrvLAW_SeaAdd1PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 1- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "426764225": {
     "Variable Label": "Pain - household chores",
@@ -9241,6 +9293,12 @@
     "Variable Label": "Activity Type",
     "Variable Name": [
       "ActAcT_ActType_v1r0"
+    ]
+  },
+  "443279888": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_7PrimaryWater1_v2r0"
     ]
   },
   "443596662": {
@@ -9883,6 +9941,12 @@
       "SrvPES_BIOSAMP3A_v1r0"
     ]
   },
+  "465315864": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_Chld1PrimWater2_v2r0"
+    ]
+  },
   "465318416": {
     "Variable Label": "Tubes Tied",
     "Variable Name": [
@@ -10020,6 +10084,12 @@
     "Variable Label": "How much time hookah or water pipe  used, [X / 60] to age [Y / 69 / current age]",
     "Variable Name": [
       "SrvSAS_HookahTm6069_v1r1"
+    ]
+  },
+  "470329758": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd4PrWater2_v2r0"
     ]
   },
   "470484596": {
@@ -10650,11 +10720,7 @@
     ]
   },
   "494698740": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_7PrimaryWater2_v2r0",
-      "SrvLAW_7PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 7- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "494937029": {
     "Variable Name": "Warm"
@@ -10863,6 +10929,12 @@
       "SrvC19_WorstSymp_v1r0"
     ]
   },
+  "502877419": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_6PrimaryWater2_v2r0"
+    ]
+  },
   "502929020": {
     "Variable Label": "Breast screening - ultrasound",
     "Variable Name": [
@@ -10896,7 +10968,8 @@
   "503218834": {
     "Variable Label": "No Complications - COVID",
     "Variable Name": [
-      "SrvC19_NoComplications_v1r0"
+      "SrvC19_NoComplications_v1r0",
+      "SrvC19_NoLongSymp_v1r0"
     ]
   },
   "503350781": {
@@ -10931,11 +11004,7 @@
     ]
   },
   "505863509": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_2PrimaryWater1_v2r0",
-      "SrvLAW_2PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 2- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "505919089": {
     "Variable Name": "More than once per day"
@@ -10977,11 +11046,7 @@
     ]
   },
   "508187475": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_5PrimaryWater2_v2r0",
-      "SrvLAW_5PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 5- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "508587741": {
     "Variable Name": "Season Address 6-Please provide the following information: - SOURCE"
@@ -11488,6 +11553,12 @@
   "526483288": {
     "Variable Name": "May"
   },
+  "526578016": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd3PrWater2_v2r0"
+    ]
+  },
   "526602834": {
     "Variable Name": "3 servings"
   },
@@ -11658,6 +11729,12 @@
     "Variable Label": "Time, [OTHER FROM CURSCHT1]",
     "Variable Name": [
       "SrvLAW_CurSchT10H_v1r0"
+    ]
+  },
+  "533281093": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_3PrimaryWater1_v2r0"
     ]
   },
   "533302603": {
@@ -11906,11 +11983,7 @@
     ]
   },
   "539909957": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_1PrimaryWater2_v2r0",
-      "SrvLAW_1PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 1- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "540340377": {
     "Variable Label": "Country",
@@ -11940,11 +12013,7 @@
     "Variable Name": "BioKit_Mouthwash_R1"
   },
   "541565665": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd6PrWater2_v2r0",
-      "SrvLAW_SeaAdd6PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 6- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "541836531": {
     "Variable Label": "D/T Base Mod MRE Start",
@@ -11953,11 +12022,7 @@
     ]
   },
   "542086156": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_8PrimaryWater2_v2r0",
-      "SrvLAW_8PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 8- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "542108835": {
     "Variable Label": "Oth Comb Estrogen & Progestin Rx Hormones - Free Text",
@@ -12161,6 +12226,12 @@
     "Variable Label": "Ba 8",
     "Variable Name": [
       "BioPack_Bag8_v1r0"
+    ]
+  },
+  "550044118": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_2PrimaryWater1_v2r0"
     ]
   },
   "550075233": {
@@ -12477,6 +12548,12 @@
       "BioCol_Dev_v1r0_SpeedLSST3",
       "BioCol_Dev_v1r0_SpeedLSST4",
       "BioCol_Dev_v1r0_SpeedLSST5"
+    ]
+  },
+  "561491411": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd10PrWater_v2r0"
     ]
   },
   "561635035": {
@@ -12967,6 +13044,12 @@
       "SrvLAW_SeaStrName3_v1r0"
     ]
   },
+  "580265128": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd2PrWater_v2r0"
+    ]
+  },
   "580367946": {
     "Variable Label": "Time Wake up Workdays/Most Days",
     "Variable Name": [
@@ -13286,6 +13369,12 @@
       "HdWd_SuffixDD_v1r0"
     ]
   },
+  "592289305": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_10PrimaryWater2_v2r0"
+    ]
+  },
   "592592455": {
     "Variable Label": "Retail/Wholesale Sales",
     "Variable Name": [
@@ -13451,11 +13540,7 @@
     "Variable Name": "Advanced degree Master's, Doctorate, etc."
   },
   "598478268": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd1PrWater2_v2r0",
-      "SrvLAW_SeaAdd1PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 1- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "598680838": {
     "Variable Label": "D/T Part SSN Sub",
@@ -13586,11 +13671,7 @@
     ]
   },
   "603945794": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd8PrWater_v2r0",
-      "SrvLAW_SeaAdd8PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 8- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "603989030": {
     "Variable Name": "Killeen Main"
@@ -13806,11 +13887,7 @@
     "Variable Name": "Cholesterol and Blood Pressure (Hypertension) Medications- Have you ever taken any of these medications at least 4 times a month for 6 months or longer? Select all that apply."
   },
   "614145455": {
-    "Variable Label": "No Mens Pd in 12 Mo - Why",
-    "Variable Name": [
-      "SrvMRE_NoPeriodReason_v2r2",
-      "SrvMRE_NoPeriodReason_v2r2"
-    ]
+    "Variable Name": "Please pick the option that best describes why you have not had a menstrual period in the past 12 months: - SOURCE"
   },
   "614208066": {
     "Variable Label": "Same Commute Cur Work Post Pan",
@@ -14175,6 +14252,12 @@
       "SrvLAW_WkCtyPstPan1_v1r0"
     ]
   },
+  "627243012": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd9PrWater_v2r0"
+    ]
+  },
   "627992821": {
     "Variable Label": "Country",
     "Variable Name": [
@@ -14360,6 +14443,12 @@
       "SrvQOL_3moSESocIso_v1r0"
     ]
   },
+  "634162640": {
+    "Variable Label": "Drink tap water, iced tea",
+    "Variable Name": [
+      "SrvLAW_TapWaterIcedTea_v3r0"
+    ]
+  },
   "634434746": {
     "Variable Label": "Mailing Address State",
     "Variable Name": [
@@ -14419,11 +14508,7 @@
     "Variable Name": "Withdrawal"
   },
   "636020848": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd8PrWater2_v2r0",
-      "SrvLAW_SeaAdd8PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 8- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "636030086": {
     "Variable Label": "Rheumatoid Arthritis",
@@ -15168,6 +15253,12 @@
   "660358706": {
     "Variable Name": "How old were you when a doctor or other health professional first told you that you have or had heart valve problems?"
   },
+  "660421166": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd5PrWater2_v2r0"
+    ]
+  },
   "660541817": {
     "Variable Label": "Oth - Free Text",
     "Variable Name": [
@@ -15310,18 +15401,10 @@
     "Variable Name": "Merrill"
   },
   "665593888": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_Chld1PrimWater2_v2r0",
-      "SrvLAW_Chld1PrimWater2_v2r0"
-    ]
+    "Variable Name": "What was the main source of water that you drank at [insert address from CHILDADD1 - CHILDADD3/your childhood home]? Please think about water used to make drinks - SOURCE"
   },
   "665978055": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_6PrimaryWater1_v2r0",
-      "SrvLAW_6PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 6- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "666011940": {
     "Variable Label": "Full Street name",
@@ -15867,9 +15950,9 @@
     "Variable Name": "Mother - How old was your mother when they were first told by a doctor or other health professional that they have or had brain cancer?"
   },
   "684082801": {
-    "Variable Label": "D/T Collections Order Placed",
+    "Variable Label": "D/T KP Collections Order Placed",
     "Variable Name": [
-      "ActCoT_ColOrderPlcdDt_v1r0"
+      "ActCoT_KPColOrderPlcdDt_v1r0"
     ]
   },
   "684217044": {
@@ -16473,6 +16556,12 @@
       "BioCol_0002_v1r0"
     ]
   },
+  "704033179": {
+    "Variable Label": "C19 Surv Vers",
+    "Variable Name": [
+      "SrvC19_SrvVersionC19_v10"
+    ]
+  },
   "704529432": {
     "Variable Name": "Requested and signed"
   },
@@ -16729,11 +16818,7 @@
     ]
   },
   "714365367": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_Chld1PrimWater_v2r0",
-      "SrvLAW_Chld1PrimWater_v2r0"
-    ]
+    "Variable Name": "What was the source of water to [insert address from CHILDADD1 - CHILDADD3/your childhood home]? - SOURCE"
   },
   "714419972": {
     "Variable Label": "Addtl Email 3",
@@ -16829,6 +16914,12 @@
   "718687985": {
     "Variable Name": "Almost every day"
   },
+  "718748949": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd7PrWater2_v2r0"
+    ]
+  },
   "718867914": {
     "Variable Label": "Child 1 Cx",
     "Variable Name": [
@@ -16860,11 +16951,7 @@
     ]
   },
   "719647239": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd4PrWater2_v2r0",
-      "SrvLAW_SeaAdd4PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 4- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "719933364": {
     "Variable Name": "Good"
@@ -16997,6 +17084,12 @@
       "SrvMRE_StrengthTime_v1r0"
     ]
   },
+  "725859556": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd6PrWater2_v2r0"
+    ]
+  },
   "725915890": {
     "Variable Label": "Bag 35",
     "Variable Name": [
@@ -17031,11 +17124,7 @@
     ]
   },
   "726654963": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_3PrimaryWater2_v2r0",
-      "SrvLAW_3PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 3- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "726699695": {
     "Variable Name": "Background and Overall Health"
@@ -17080,11 +17169,7 @@
     "Variable Name": "Address 1- What year did you move out of [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]?"
   },
   "728256340": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd7PrWater_v2r0",
-      "SrvLAW_SeaAdd7PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 7- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "728267588": {
     "Variable Name": "Initialized"
@@ -17469,11 +17554,7 @@
     ]
   },
   "740535024": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_9PrimaryWater2_v2r0",
-      "SrvLAW_9PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 9- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "740582332": {
     "Variable Label": "BL D/T Any Spec Coll RRL",
@@ -17495,6 +17576,12 @@
   },
   "741094625": {
     "Variable Name": "Separated"
+  },
+  "741541853": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd9PrWater2_v2r0"
+    ]
   },
   "741643840": {
     "Variable Label": "Cigarillo",
@@ -17630,6 +17717,12 @@
   },
   "745775718": {
     "Variable Name": "In total, how many months or years have you used patch estrogen-only medication?"
+  },
+  "745985679": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_7PrimaryWater2_v2r0"
+    ]
   },
   "746012894": {
     "Variable Label": "Current Weight",
@@ -17872,11 +17965,7 @@
     "Variable Name": "5 to 6 hours"
   },
   "755923078": {
-    "Variable Label": "Why smoke marijuana",
-    "Variable Name": [
-      "SrvSAS_WhySmokeTobMJ_v2r0",
-      "SrvSAS_WhySmokeTobMJ_v2r0"
-    ]
+    "Variable Name": "Why [do/did] you smoke a combination of cannabis with tobacco? - SOURCE"
   },
   "756061540": {
     "Variable Label": "Motorcycle commute from current school",
@@ -18375,11 +18464,7 @@
     ]
   },
   "771505558": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd3PrWater_v2r0",
-      "SrvLAW_SeaAdd3PrWater_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 3- What [is/was] the source of water to [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided? - SOURCE"
   },
   "771526486": {
     "Variable Label": "# Yrs Ibuprofen",
@@ -18499,6 +18584,12 @@
   },
   "774774759": {
     "Variable Name": "Child 1- How old was your [CHILD INITIALS OR NICKNAME/YOUR CHILD] when they were first told by a doctor or other health professional that they have or had Ovarian cancer?"
+  },
+  "774917669": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd5PrWater_v2r0"
+    ]
   },
   "774928994": {
     "Variable Label": "None Fully Describe Me - Free Text",
@@ -18680,6 +18771,18 @@
       "SrvMRE_TrblSleeping_v1r0"
     ]
   },
+  "781288845": {
+    "Variable Label": "Why smoke marijuana",
+    "Variable Name": [
+      "SrvSAS_WhySmokeMJ_v2r0"
+    ]
+  },
+  "781313216": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd6PrWater_v2r0"
+    ]
+  },
   "781650542": {
     "Variable Label": "Why [do/did] you use use THC concentrates via dabbing - Descriptive",
     "Variable Name": [
@@ -18756,6 +18859,8 @@
       "SrvMW_Language_v1r0",
       "SrvCoE_Language_v1r0",
       "SrvScr_Language_v1r0",
+      "SrvC19_Language_v1r0",
+      "SrvOAG_Language_v1r0",
       "SrvDHQ3_6moLanguage_v1r0",
       "SrvROI_PrefLanguage_v1r0",
       "SrvDSQ_6moLanguage_v1r0"
@@ -18863,6 +18968,12 @@
   },
   "786757575": {
     "Variable Name": "Site PI listed on the site-specific consent form"
+  },
+  "786760753": {
+    "Variable Label": "Drink tap water, hot tea",
+    "Variable Name": [
+      "SrvLAW_TapWaterTea_v3r0"
+    ]
   },
   "786930107": {
     "Variable Label": "BL Clin Site Ur Coll",
@@ -19056,6 +19167,12 @@
   },
   "794247035": {
     "Variable Name": "Antarctica"
+  },
+  "794421227": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_11PrimaryWater1_v2r0"
+    ]
   },
   "794613585": {
     "Variable Label": "BOH Surv Vers",
@@ -19653,11 +19770,7 @@
     "Variable Name": "Adopted"
   },
   "810324917": {
-    "Variable Label": "Why consume marijuana in food or drinks",
-    "Variable Name": [
-      "SrvSAS_WhyEdibles_v3r0",
-      "SrvSAS_WhyEdibles_v3r0"
-    ]
+    "Variable Name": "Why [do/did] you consume cannabis edibles, drinks, or capsules? - SOURCE"
   },
   "810608313": {
     "Variable Label": "Number of servings consumed  marijuana in food or drinks, servings per day",
@@ -20004,11 +20117,7 @@
     ]
   },
   "823509509": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd2PrWater2_v2r0",
-      "SrvLAW_SeaAdd2PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 2- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "823541843": {
     "Variable Label": "Able to Choose Sleep/Wake Time Non-Workdays",
@@ -20050,11 +20159,7 @@
     ]
   },
   "825109070": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_10PrimaryWater2_v2r0",
-      "SrvLAW_10PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 10- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "825189914": {
     "Variable Name": "Pills per day regular or extra strength aspirin - SOURCE"
@@ -20699,6 +20804,12 @@
       "SrvBOH_ShorterNow_v1r0"
     ]
   },
+  "848864202": {
+    "Variable Label": "OAG Surv Vers",
+    "Variable Name": [
+      "SrvOAG_SrvVersionDAG_v10"
+    ]
+  },
   "849066624": {
     "Variable Name": "Address 4- What year did you move out of [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]?"
   },
@@ -20739,11 +20850,7 @@
     "Variable Name": "Seasonal Address 5- In general, how many months per year did you spend at [insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]?"
   },
   "850202336": {
-    "Variable Label": "Insulin Conc",
-    "Variable Name": [
-      "SrvMRE_InsulinConc_v2r0",
-      "SrvMRE_InsulinConc_v2r0"
-    ]
+    "Variable Name": "On the days that you took insulin, what concentration did you take? - SOURCE"
   },
   "850350557": {
     "Variable Label": "Do Not Know 6-Previous",
@@ -20823,6 +20930,12 @@
     "Variable Label": "First time screened for oral cancer",
     "Variable Name": [
       "SrvScr_ORSCREEN1_v1r0"
+    ]
+  },
+  "852877446": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd7PrWater_v2r0"
     ]
   },
   "852898339": {
@@ -21831,6 +21944,12 @@
       "SrvSAS_AgeSmokeMJReg_v2r1"
     ]
   },
+  "890059935": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_5PrimaryWater1_v2r0"
+    ]
+  },
   "890134757": {
     "Variable Label": "Other: Please describe",
     "Variable Name": [
@@ -22447,6 +22566,12 @@
   "913612617": {
     "Variable Name": "Chad"
   },
+  "913746491": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_2PrimaryWater2_v2r0"
+    ]
+  },
   "913974510": {
     "Variable Label": "Date Avail",
     "Variable Name": [
@@ -22816,11 +22941,7 @@
     "Variable Name": "Full head of hair with no hair loss."
   },
   "927932321": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_11PrimaryWater2_v2r0",
-      "SrvLAW_11PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 11- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "928018967": {
     "Variable Name": "Korea (Democratic People'S Republic Of)"
@@ -22943,11 +23064,7 @@
     "Variable Name": "Finland"
   },
   "933017499": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_6PrimaryWater2_v2r0",
-      "SrvLAW_6PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 6- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "933110091": {
     "Variable Label": "Oth Cx - Free Text",
@@ -22983,11 +23100,7 @@
     ]
   },
   "934184033": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_4PrimaryWater2_v2r0",
-      "SrvLAW_4PrimaryWater2_v2r0"
-    ]
+    "Variable Name": "Address 4- What [is/was] the main source of water that you [drink/drank] at [insert address from HOMEADD1 - HOMEADD3/current address/the 2nd address you provided/etc.]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "934298480": {
     "Variable Label": "Site Reported Age",
@@ -22999,6 +23112,12 @@
     "Variable Label": "First HrHPV test",
     "Variable Name": [
       "SrvScr_CHRHPV1_v1r0"
+    ]
+  },
+  "934555632": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAdd3PrWater_v2r0"
     ]
   },
   "934567929": {
@@ -23104,6 +23223,12 @@
       "SrvSAS_THCUseED_v3r0"
     ]
   },
+  "937608354": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_5PrimaryWater2_v2r0"
+    ]
+  },
   "938150507": {
     "Variable Name": "Child 1- How old was your [CHILD INITIALS OR NICKNAME/YOUR CHILD] when they were first told by a doctor or other health professional that they have or had bladder cancer?"
   },
@@ -23174,6 +23299,12 @@
     "Variable Label": "Other: Please describe",
     "Variable Name": [
       "SrvLAW_SeasWtr1_8_Oth_v1r0"
+    ]
+  },
+  "940253045": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_10PrimaryWater1_v2r0"
     ]
   },
   "940329442": {
@@ -23272,6 +23403,12 @@
       "SrvSS_TmStart_v1r0"
     ]
   },
+  "943398317": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_11PrimaryWater2_v2r0"
+    ]
+  },
   "943427992": {
     "Variable Name": "Variant A"
   },
@@ -23314,11 +23451,7 @@
     ]
   },
   "944517297": {
-    "Variable Label": "Drink tap water, other",
-    "Variable Name": [
-      "SrvLAW_TapWaterOther_v3r0",
-      "SrvLAW_TapWaterOther_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you use tap water from your home to make [insert response from DRINKSWTR1/other beverages]? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "944699052": {
     "Variable Label": "Last 12 Mons - Swam Laps",
@@ -23609,11 +23742,7 @@
     "Variable Name": "3 to 4"
   },
   "953722451": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_SeaAdd5PrWater2_v2r0",
-      "SrvLAW_SeaAdd5PrWater2_v2r0"
-    ]
+    "Variable Name": "Seasonal Address 5- What [is/was] the main source of water that you [drink/drank] at [insert address insert address from SEASADD1 - SEASADD3/ the 1st/2nd/3rd/etc. address you provided]? Please think about water you used to make drinks such as coffee and tea, and  plain water that you  [drink/drank]. - SOURCE"
   },
   "954318357": {
     "Variable Name": "Louder than talking"
@@ -23628,6 +23757,12 @@
         "BioBPTL_ColCupLeakTotal_v1r0",
         "BioBPTL_ColCupLeakPart_v1r0"
       ]
+    ]
+  },
+  "955136492": {
+    "Variable Label": "Drink tap water, other",
+    "Variable Name": [
+      "SrvLAW_TapWaterOther_v3r0"
     ]
   },
   "955154600": {
@@ -23723,11 +23858,7 @@
     ]
   },
   "957717014": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_3PrimaryWater1_v2r0",
-      "SrvLAW_3PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 3- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "957875649": {
     "Variable Name": "Have you ever had any of these tests to check for ovarian cancer or other conditions? Select all that apply."
@@ -23755,11 +23886,7 @@
     "Variable Name": "Anguilla"
   },
   "958419506": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_1PrimaryWater1_v2r0",
-      "SrvLAW_1PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 1- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "958538953": {
     "Variable Name": "Yes, in the past 3 months"
@@ -23858,11 +23985,7 @@
     "Variable Name": "1 to 2"
   },
   "961178879": {
-    "Variable Label": "Drink tap water, coffee",
-    "Variable Name": [
-      "SrvLAW_TapWaterCoffee_v3r0",
-      "SrvLAW_TapWaterCoffee_v3r0"
-    ]
+    "Variable Name": "In a usual week, about how often do you use tap water from your home to make a cup of coffee? We are interested in all tap water, whether or not it has been filtered or treated. - SOURCE"
   },
   "961267001": {
     "Variable Name": "Have you ever had any of these procedures to check for breast cancer or other conditions? Select all that apply."
@@ -24266,6 +24389,12 @@
   "978485677": {
     "Variable Name": "How old were you when a doctor or other health professional first told you that you have or had HPV?"
   },
+  "978628128": {
+    "Variable Label": "Primary water source",
+    "Variable Name": [
+      "SrvLAW_SeaAd10PrWater2_v2r0"
+    ]
+  },
   "979256174": {
     "Variable Name": "Passive recruit signed in as Active recruit"
   },
@@ -24508,11 +24637,7 @@
     "Variable Name": "How old were you when you first had bariatric surgery ?"
   },
   "986989731": {
-    "Variable Label": "Primary water source",
-    "Variable Name": [
-      "SrvLAW_5PrimaryWater1_v2r0",
-      "SrvLAW_5PrimaryWater1_v2r0"
-    ]
+    "Variable Name": "Address 5- What [is/was] the source of water to [insert address from HOMEADD1 - HOMEADD3/ current address/the 2nd address you provided/etc.]? - SOURCE"
   },
   "987244039": {
     "Variable Label": "Phys Address Line 3",
@@ -24833,6 +24958,12 @@
     "Variable Label": "Lactose trait",
     "Variable Name": [
       "GWSCGR_Lactose_v1r0"
+    ]
+  },
+  "997708616": {
+    "Variable Label": "Why use THC concentrates via dabbing",
+    "Variable Name": [
+      "SrvSAS_WhyTHC_v2r0"
     ]
   },
   "997984387": {

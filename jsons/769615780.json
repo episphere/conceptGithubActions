@@ -11,7 +11,6 @@
     "266600170.json"
   ],
   "Deprecated, New, or Revised": "Revised",
-  "Date Deprecated, New, or Revised Variable Pushed to Prod": "8/26/26",
   "conceptId": "769615780",
   "Current Question Text": "Date/Time Blood Order Placed",
   "Variable Label": "BL D/T Blood Order",
@@ -23,12 +22,12 @@
   "Current Format/Value": "Example: 2020-07-17T15:21:26.763Z",
   "Required": "Yes",
   "PII": "No",
-  "Notes": "ISO to be converted to SAS format. from site EMR, sent to NCI via API; Last updated 3/21/24; Updated Variable Name (8/5/26) from prefix BioClin to BioCol",
+  "Notes": "ISO to be converted to SAS format. from site EMR, sent to NCI via API; Last updated 3/21/24; Updated Variable Name (8/5/26) from prefix BioClin to BioCol; Last pushed to prod 8/26/26; Revised Notes (11/24/26): Beginning 11/5/26, HFH stopped sending data for this variable for baseline collections. HFH will not send this variable for Standard Specimen (SSC) Follow Up Collections.",
   "Derivation Notes": "Required = Yes, if BioClin_BldOrderPlaced_v1r0 =1",
   "Dictionary": "Biospecimen Clinical",
   "State Attribute": "No",
   "Default Value": "No",
-  "Date added or modified": "8/5/26",
-  "GCP Document/Table": "Participants Table Nested structure: d_173836415_d_266600170_d_769615780 (2nd CID may change based on BL/F-U1,2,3)",
+  "Date added or modified": "11/24/26",
+  "GCP Document/Table": "Participants Table Nested structure: d_173836415_d_266600170_d_769615780",
   "IMS Review Notes": "Updated Secondary Source to Collection Details and Variable name BioClin_BldOrderPlacdDt_v1r0 with BioClin_BldOrdPlacdDtBL_v1r0"
 }

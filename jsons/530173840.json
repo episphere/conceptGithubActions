@@ -9,7 +9,6 @@
     "266600170.json"
   ],
   "Deprecated, New, or Revised": "Revised",
-  "Date Deprecated, New, or Revised Variable Pushed to Prod": "8/26/26",
   "conceptId": "530173840",
   "Current Question Text": "Blood Order Placed",
   "Variable Label": "BL Blood Order",
@@ -19,12 +18,12 @@
   "Variable Type": "Num",
   "Variable Length": "1",
   "PII": "No",
-  "Notes": "from site EMR, sent to NCI via API; Last modified 3/21/24; Updated Variable Name (8/5/26) from prefix BioClin to BioCol",
+  "Notes": "From site EMR, sent to NCI via API; Last modified 3/21/24; Updated Variable Name (8/5/26) from prefix BioClin to BioCol; Last pushed to prod (8/26/26): Revised Notes (11/24/26): Beginning 11/5/26, HFH stopped sending data for this variable for baseline collections. HFH will not send this variable for Standard Specimen (SSC) Follow Up Collections",
   "Dictionary": "Biospecimen Clinical",
   "State Attribute": "No",
   "Default Value": "No",
-  "Date added or modified": "8/5/26",
-  "GCP Document/Table": "Participants Table Nested structure: d_173836415_d_266600170_d_530173840 (2nd CID may change based on BL/F-U1,2,3)",
+  "Date added or modified": "11/24/26",
+  "GCP Document/Table": "Participants Table Nested structure: d_173836415_d_266600170_d_530173840",
   "IMS Review Notes": "Updated Secondary Source to Collection Details and Variable name BioClin_BldOrderPlaced_v1r0 with  BioClin_BldOrderPlcdBL_v1r0",
   "Formula for Index": [
     "2251",

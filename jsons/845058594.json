@@ -3,10 +3,9 @@
     "611165967.json"
   ],
   "Secondary Source": [
-    "387849913.json"
+    "863380434.json"
   ],
-  "Deprecated, New, or Revised": "New",
-  "Date Deprecated, New, or Revised Variable Pushed to Prod": "11/4/26",
+  "Deprecated, New, or Revised": "Revised",
   "conceptId": "845058594",
   "Current Question Text": "Flag to indicate that an order was placed (blood or urine) at a KP Site for SSC Collections",
   "Variable Label": "Flag - KP Order Placed  Collection",
@@ -15,19 +14,19 @@
   ],
   "Variable Type": "Num",
   "Variable Length": "1",
-  "Notes": "Added on 8/5/26; Revised Notes on 9/3/25: Pts must be a KP member at the time of collection; if no longer a member, KP won't place the order or send an order-placed date; If an order is cancelled, KP changes the flag Yes to No, which stops messages",
-  "Date added or modified": "8/5/26",
-  "GCP Document/Table": "Collections Tracking",
+  "Notes": "Added on 8/5/26; Revised Notes on 9/3/25: Pts must be a KP member at the time of collection; if no longer a member, KP won't place the order or send an order-placed date; If an order is cancelled, KP changes the flag Yes to No, which stops messages; Revised (11/20/26): Changed Secondary Source from Collections Tracking to Activities Tracking",
+  "Date added or modified": "11/20/26",
+  "GCP Document/Table": "Activities Tracking",
   "Stub Record Variable to be Retained": "Yes",
   "Formula for Index": [
-    "13500",
     "13501",
-    "13502"
+    "13502",
+    "13503"
   ],
   "Index": [
-    "13500",
     "13501",
-    "13502"
+    "13502",
+    "13503"
   ],
   "Current Format/Value": {
     "104430631.json": "0",

@@ -2,21 +2,26 @@
   "conceptId": "503218834",
   "Current Question Text": "None",
   "Primary Source": [
+    "129084651.json",
     "129084651.json"
   ],
   "Secondary Source": [
+    "408693886.json",
     "408693886.json"
   ],
   "Current Source Question": [
-    "737077131.json"
+    "737077131.json",
+    "867080871.json"
   ],
   "GridID/Source Question Name": [
-    "SrvC19_Complications_v1r0"
+    "SrvC19_Complications_v1r0",
+    "SrvC19_LongCovid_v1r0"
   ],
   "Deprecated, New, or Revised": "New",
   "Variable Label": "No Complications - COVID",
   "Variable Name": [
-    "SrvC19_NoComplications_v1r0"
+    "SrvC19_NoComplications_v1r0",
+    "SrvC19_NoLongSymp_v1r0"
   ],
   "Variable Type": "Num",
   "Variable Length": "1",
@@ -25,12 +30,12 @@
   "Date added or modified": "6/8/26",
   "Question Type": "Select all that apply",
   "Formula for Index": [
-    "12385",
-    "12386"
+    "12391",
+    "12392"
   ],
   "Index": [
-    "12385",
-    "12386"
+    "12391",
+    "12392"
   ],
   "Current Format/Value": {
     "104430631.json": "0",

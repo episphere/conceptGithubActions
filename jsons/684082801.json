@@ -1,27 +1,26 @@
 {
-  "Formula for Index": "13499",
-  "Index": "13499",
+  "Formula for Index": "13500",
+  "Index": "13500",
   "Primary Source": [
     "611165967.json"
   ],
   "Secondary Source": [
-    "387849913.json"
+    "863380434.json"
   ],
-  "Deprecated, New, or Revised": "New",
-  "Date Deprecated, New, or Revised Variable Pushed to Prod": "11/4/26",
+  "Deprecated, New, or Revised": "Revised",
   "conceptId": "684082801",
-  "Current Question Text": "Date/Timestamp Collections Order Placed",
-  "Variable Label": "D/T Collections Order Placed",
+  "Current Question Text": "Date/Timestamp Collections Order Placed at a KP Site for SSC Collections",
+  "Variable Label": "D/T KP Collections Order Placed",
   "Variable Name": [
-    "ActCoT_ColOrderPlcdDt_v1r0"
+    "ActCoT_KPColOrderPlcdDt_v1r0"
   ],
   "Variable Type": "ISO-Offset",
   "Variable Length": "24",
   "Current Format/Value": "Ex: 2026-07-29T13:53:00-05:00",
   "Required": "Yes",
   "PII": "Yes",
-  "Notes": "Added on 8/5/26: D/T formatted in ISO format with offset (to local time), not UTC-ISO",
-  "Date added or modified": "8/5/26",
-  "GCP Document/Table": "Collections Tracking",
+  "Notes": "Added on 8/5/26: D/T formatted in ISO format with offset (to local time), not UTC-ISO; Revised (11/20/26): Changed Secondary Source from Collections Tracking to Activities Tracking; Updated Variable Label, Variable Name, and Current Question Text to include KP-specific wording",
+  "Date added or modified": "11/20/26",
+  "GCP Document/Table": "Activities Tracking",
   "Stub Record Variable to be Retained": "Yes"
 }

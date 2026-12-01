@@ -1,0 +1,46 @@
+{
+  "Primary Source": [
+    "129084651.json"
+  ],
+  "Secondary Source": [
+    "965707586.json"
+  ],
+  "Current Source Question": [
+    "755923078.json"
+  ],
+  "Deprecated, New, or Revised": "Revised",
+  "Date Deprecated, New, or Revised Variable Pushed to Prod": "11/5/26",
+  "conceptId": "233510215",
+  "Current Question Text": "Why [do/did] you smoke a combination of cannabis with tobacco?",
+  "Variable Label": "Why smoke marijuana",
+  "Variable Name": [
+    "SrvSAS_WhySmokeTobMJ_v2r0"
+  ],
+  "Variable Type": "Num",
+  "Variable Length": "2",
+  "Required": "No",
+  "PII": "No",
+  "Date added or modified": "11/18/26",
+  "IMS Review Notes": "Updated question text. Unharmonized source question from question text. Added prod push date. Added revised and date pushed to prod.",
+  "Formula for Index": [
+    "6843",
+    "6844",
+    "6845",
+    "6846",
+    "6847"
+  ],
+  "Index": [
+    "6843",
+    "6844",
+    "6845",
+    "6846",
+    "6847"
+  ],
+  "Current Format/Value": {
+    "437269318.json": "0",
+    "838317013.json": "1",
+    "585672584.json": "2",
+    "807835037.json": "55",
+    "746038746.json": "99"
+  }
+}
